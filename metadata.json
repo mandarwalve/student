@@ -1,0 +1,6 @@
+{
+  "name": "StudentLife",
+  "description": "An elegant, minimalist student dashboard and productivity platform designed for high-achieving student life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

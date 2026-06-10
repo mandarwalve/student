@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=JetBrains+Mono:wght@100..800&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #09090b;
+  --color-surface-dim: #09090b;
+  --color-surface-bright: #27272a;
+  --color-surface-container-lowest: #040405;
+  --color-surface-container-low: #0f2022;
+  --color-surface-container: #18181b;
+  --color-surface-container-high: #27272a;
+  --color-surface-container-highest: #3f3f46;
+  --color-on-surface: #f4f4f5;
+  --color-on-surface-variant: #a1a1aa;
+  --color-inverse-surface: #f4f4f5;
+  --color-inverse-on-surface: #18181b;
+  --color-outline: #52525b;
+  --color-outline-variant: #3f3f46;
+  --color-surface-tint: #f97316;
+  --color-primary: #f97316;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #ea580c;
+  --color-on-primary-container: #ffedd5;
+  --color-inverse-primary: #c2410c;
+  --color-secondary: #a1a1aa;
+  --color-on-secondary: #09090b;
+  --color-secondary-container: #27272a;
+  --color-on-secondary-container: #e4e4e7;
+  --color-tertiary: #d4d4d8;
+  --color-on-tertiary: #09090b;
+  --color-tertiary-container: #52525b;
+  --color-on-tertiary-container: #f4f4f5;
+  --color-error: #ef4444;
+  --color-on-error: #ffffff;
+  --color-error-container: #991b1b;
+  --color-on-error-container: #fee2e2;
+  
+  --font-sans: "Space Grotesk", "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #09090b;
+  color: #f4f4f5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.glass {
+  background: rgba(15, 15, 18, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(63, 63, 70, 0.5);
+}
+
+.glass-card {
+  background: rgba(24, 24, 27, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(63, 63, 70, 0.4);
+}
+
+.orange-glow {
+  box-shadow: 0 0 24px var(--glow-color, rgba(249, 115, 22, 0.12));
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Hide scrollbar for cleaner mobile look */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
